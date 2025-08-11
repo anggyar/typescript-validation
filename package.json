@@ -1,0 +1,30 @@
+{
+    "name": "typescript-validation",
+    "version": "1.0.0",
+    "description": "Learn Typescript validation",
+    "main": "index.js",
+    "scripts": {
+        "test": "jest"
+    },
+    "jest": {
+        "transform": {
+            "^.+\\.[t|j]sx?$": "babel-jest"
+        }
+    },
+    "author": "Anggyar Muhamad Yahya",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@babel/preset-env": "^7.28.0",
+        "@babel/preset-typescript": "^7.27.1",
+        "@jest/globals": "^30.0.5",
+        "@types/jest": "^30.0.0",
+        "babel-jest": "^30.0.5",
+        "jest": "^30.0.5",
+        "ts-jest": "^29.4.1",
+        "typescript": "^5.9.2"
+    },
+    "dependencies": {
+        "zod": "^4.0.17"
+    }
+}
